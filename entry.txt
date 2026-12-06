@@ -1,0 +1,1 @@
+Our codebase vibes like a group project where final_v2_REAL.ts runs production, utils.ts holds 3,900 'temporary' helpers, and nobody opens the auth folder without lighting incense first.
